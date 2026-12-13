@@ -3,741 +3,602 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Pragnya</title>
-    <meta name="description" content="Pragnya Pathak's Portfolio" />
+    <title>Pragnya Pathak | AI Engineer, On-Device AI &amp; LLM Optimization</title>
+    <meta
+      name="description"
+      content="Pragnya Pathak is an AI Engineer at Qualcomm in San Diego, optimizing and deploying LLMs, VLMs and diffusion models for on-device inference on Snapdragon NPUs. MS in Machine Learning &amp; Data Science, UC San Diego."
+    />
+    <meta property="og:title" content="Pragnya Pathak | AI Engineer" />
+    <meta
+      property="og:description"
+      content="AI Engineer at Qualcomm: on-device LLM, VLM and diffusion model quantization, optimization and deployment."
+    />
+    <meta property="og:image" content="./images/pragnya_photo.jpg" />
 
     <link rel="stylesheet" href="style.css" />
-
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
       rel="stylesheet"
     />
-    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
   </head>
   <body>
-    <header class="header">
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"
+        />
+      </symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"
+        />
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2" />
+          <path d="m22 6-10 7L2 6" />
+        </g>
+      </symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" />
+          <circle cx="12" cy="10" r="3" />
+        </g>
+      </symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="header" id="top">
       <div class="header__content">
-        <div class="header__logo-container">
-          <div class="header__logo-img-cont">
-            <img
-              src="./images/pragnya_photo.jpg"
-              alt="Pragnya Pathak Logo Image"
-              class="header__logo-img"
-            />
-          </div>
+        <a href="#top" class="header__logo-container" aria-label="Back to top">
+          <span class="header__logo-img-cont">
+            <img src="./images/pragnya_photo.jpg" alt="" class="header__logo-img" />
+          </span>
           <span class="header__logo-sub">Pragnya Pathak</span>
-        </div>
-        <div class="header__main">
-          <ul class="header__links">
-            <li class="header__link-wrapper">
-              <a href="./index.html" class="header__link"> Home </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#about" class="header__link">About </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#education" class="header__link">Education </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#experiences" class="header__link">Experiences </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#projects" class="header__link">
-                Projects
-              </a>
-            </li>
-<!--             <li class="header__link-wrapper">
-              <a href="./index.html#blogs" class="header__link">
-                Blogs
-              </a>
-            </li> -->
-            <li class="header__link-wrapper">
-              <a href="./index.html#certifications" class="header__link">
-                Certifications
-              </a>
-            </li>
-            <li class="header__link-wrapper">
-              <a href="./index.html#contact" class="header__link"> Contact </a>
-            </li>
+        </a>
+        <nav class="header__nav" aria-label="Primary">
+          <button
+            class="header__menu-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-links"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="header__menu-bar"></span>
+            <span class="header__menu-bar"></span>
+            <span class="header__menu-bar"></span>
+          </button>
+          <ul class="header__links" id="nav-links">
+            <li><a href="#about" class="header__link">About</a></li>
+            <li><a href="#experience" class="header__link">Experience</a></li>
+            <li><a href="#projects" class="header__link">Projects</a></li>
+            <li><a href="#skills" class="header__link">Skills</a></li>
+            <li><a href="#education" class="header__link">Education</a></li>
+            <li><a href="#contact" class="header__link header__link--cta">Contact</a></li>
           </ul>
-          <div class="header__main-ham-menu-cont">
-            <img
-              src="./assets/svg/ham-menu.svg"
-              alt="hamburger menu"
-              class="header__main-ham-menu"
-            />
-            <img
-              src="./assets/svg/ham-menu-close.svg"
-              alt="hamburger menu close"
-              class="header__main-ham-menu-close d-none"
-            />
-          </div>
-        </div>
-      </div>
-      <div class="header__sm-menu">
-        <div class="header__sm-menu-content">
-          <ul class="header__sm-menu-links">
-            <li class="header__sm-menu-link">
-              <a href="./index.html"> Home </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#about"> About </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#education"> Education </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#experiences"> Experiences </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#projects"> Projects </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#certifications"> Certifications </a>
-            </li>
-
-            <li class="header__sm-menu-link">
-              <a href="./index.html#contact"> Contact </a>
-            </li>
-          </ul>
-        </div>
+        </nav>
       </div>
     </header>
-    <section class="home-hero">
-      <div class="home-hero__content">
-        <h1 class="heading-primary">Hey, I am Pragnya</h1>
-        <div class="home-hero__info">
-          <p class="text-primary">
-            I am a machine learning and data science graduate at UCSD. I am passionate about creating impactful solutions through AI and deep learning.
-          </p>
-        </div>
-        <div class="home-hero__cta">
-          <a href="./#contact" class="btn btn--bg">Contact me</a>
-        </div>
-      </div>
-      <div class="home-hero__socials">
-        <div class="home-hero__social">
-          <a href="mailto:prpathak@ucsd.edu" class="home-hero__social-icon-link" target="_blank">
-            <img src="./images/email.png" alt="icon"
-              class="home-hero__social-icon"/>
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="https://www.linkedin.com/in/pragnya-pathak/" class="home-hero__social-icon-link" target="_blank">
-            <img
-              src="https://d33wubrfki0l68.cloudfront.net/d8e6e1e636531e28274a1b8b6d947b817f6145bd/d42d3/assets/svg/linkedin-dark.svg"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        <div class="home-hero__social">
-          <a href="https://github.com/pathak-pragnya" class="home-hero__social-icon-link" target="_blank">
-            <img
-              src="https://d33wubrfki0l68.cloudfront.net/38469cf88d038b6ba3322c9fcb93a8f7167df4b9/cb0b9/assets/svg/github-dark.svg"
-              alt="icon"
-              class="home-hero__social-icon"
-            />
-          </a>
-        </div>
-        
-      </div>
-      <div class="home-hero__mouse-scroll-cont">
-        <div class="mouse"></div>
-      </div>
-    </section>
-    <section id="about" class="about sec-pad">
-      <div class="main-container">
-        <h2 class="heading heading-sec heading-sec__mb-med">
-          <span class="heading-sec__main">About Me</span>
-          <span class="heading-sec__sub">
-            
-          </span>
-        </h2>
-        <div class="about__content">
-          <div class="about__content-main">
-            <h3 class="about__content-title">Hey! It's
-                <strong>Pragnya Pathak</strong></h3>
-            <div class="about__content-details">
-              <p class="about__content-details-para">
-                Welcome to my digital space! <br>I’m Pragnya Upendra Pathak, a passionate <strong> Machine Learning Engineer </strong>and a <strong>masters student at UCSD</strong> specializing in Machine Learning and Data Science. With hands-on experience in <strong>computer vision, deep learning, and GPU programming</strong>, I thrive at the intersection of innovation and impact.
-                <br>
-                From building models inspired by brain to fine-tuning large language models, I love solving complex problems and creating scalable solutions. When I’m not building and training models or diving into datasets, you can find me experimenting with new projects or exploring cutting-edge AI advancements. <br>Let’s create something incredible together!
-              </p>
-            </div>
-            <a href="mailto:prpathak@ucsd.edu" class="btn btn--med btn--theme dynamicBgClr"
-              >Contact</a
-            >
-          </div>
-          <div class="about__content-skills">
-            <h3 class="about__content-title">My Skills</h3>
-            <div class="skills">
-              <div class="skills__skill">Python</div>
-              <div class="skills__skill">C++</div>
-              <div class="skills__skill">SQL</div>
-              <div class="skills__skill">CUDA</div>
-              <div class="skills__skill">MATLAB</div>
-              <div class="skills__skill">MLOps</div>
-              <div class="skills__skill">Neuroscience</div>
-              <div class="skills__skill">Macine Learning</div>
-              <div class="skills__skill">Deep Learning</div>
-              <div class="skills__skill">Computer Vision</div>
-              <div class="skills__skill">Natural Language Processing (NLP)</div>
-              <div class="skills__skill">Recommendation Systems</div>
-              <div class="skills__skill">Parallel Programming</div>
-              <div class="skills__skill">Image Processing</div>
-              <div class="skills__skill">Embedded Systems</div>
-              <div class="skills__skill">Database Management</div>
-              <div class="skills__skill">PyTorch</div>
-              <div class="skills__skill">TensorFlow</div>
-              <div class="skills__skill">Keras</div>
-              <div class="skills__skill">OpenCV</div>
-              <div class="skills__skill">Pandas</div>
-              <div class="skills__skill">Numpy</div>
-              <div class="skills__skill">Scikit-Learn</div>
-              <div class="skills__skill">NLTK</div>
-              <div class="skills__skill">Model Optimization</div>
-              <div class="skills__skill">Object Detection</div>
-              <div class="skills__skill">AutoML</div>
-              <div class="skills__skill">Optical Character Recognition</div>
-              <div class="skills__skill">TensorRT</div>
-              <div class="skills__skill">Quantization and Pruning</div>
-              <div class="skills__skill">Embedded Systems</div>
-              <div class="skills__skill">Linear Algebra</div>
-              <div class="skills__skill">Statistical Learning</div>
-              <div class="skills__skill">Probability</div>
-              <div class="skills__skill">C</div>
-              <div class="skills__skill">GIT</div>
-              <div class="skills__skill">SQL</div>
-              <div class="skills__skill">Firebase</div>
-              <div class="skills__skill">Google Cloud Platform (GCP)</div>
-              <div class="skills__skill">Docker</div>
-              <div class="skills__skill">Kubernetes</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-
-    <section id="education" class="projects sec-pad">
-      <h2 class="heading heading-sec heading-sec__mb-bg">
-        <span class="heading-sec__main">Education</span>
-      </h2>
-      <div class="education-cards-div">
-        <div class="experience-card">
-          <div class="experience-banner" style="background: rgb(21, 36, 67);">
-            <div class="experience-blurred_div">
-
+    <main id="main">
+      <section class="hero">
+        <div class="main-container hero__grid">
+          <div class="hero__text">
+            <p class="hero__eyebrow">AI Engineer at Qualcomm &middot; San Diego, CA</p>
+            <h1 class="hero__title">Pragnya Pathak</h1>
+            <p class="hero__tagline">
+              I make large models run fast and accurately <strong>on-device</strong>: quantizing, optimizing and
+              deploying LLMs, VLMs, ASR and diffusion models on <strong>Snapdragon NPUs</strong>.
+            </p>
+            <div class="hero__cta">
+              <a href="mailto:pragnyapathak99@gmail.com" class="btn btn--theme">Get in touch</a>
+              <a href="#experience" class="btn btn--theme-inv">View experience</a>
             </div>
-            <div class="experience-div-company">
-              <h5 class="experience-text-company">University of California, San Diego</h5>
-            </div>
-            <img crossorigin="anonymous" class="experience-roundedimg" src="./images/ucsd_logo.png" alt="UCSD">
-          </div>
-          <div class="experience-text-details">
-            <h5 class="experience-text-role">Master of Science <br> Machine Learning and Data Science <br>(Electrical and Computer Engineering)</h5>
-            <h5 class="experience-text-date">September 2023 -- March 2025</h5>
-            <p class="subTitle experience-text-desc">GPA: 3.65/4</p>
-            <div class="skills">
-              <div class="skills__skill">Natural Language Processing</div>
-              <div class="skills__skill">Computer Vision</div>
-              <div class="skills__skill">Deep Learning</div>
-              <div class="skills__skill">Machine Learning</div>
-              <div class="skills__skill">Statistical Learning</div>
-              <div class="skills__skill">Linear Algebra</div>
-              <div class="skills__skill">Probability</div>
-              <div class="skills__skill">Programming for Data Analysis</div>
-              <div class="skills__skill">Thesis Research</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="experience-card">
-          <div class="experience-banner" style="background: rgb(215, 218, 199);">
-            <div class="experience-blurred_div">
-
-            </div>
-            <div class="experience-div-company">
-              <h5 class="experience-text-company">Mumbai University <br>(Dwarkadas J. Sanghvi College of Engg)</h5>
-            </div>
-            <img crossorigin="anonymous" class="experience-roundedimg" src="./images/DJSCE_Logo.png" alt="mu">
-          </div>
-          <div class="experience-text-details">
-            <h5 class="experience-text-role">Bachelor of Engineer <br> Electronics Engineering</h5>
-            <h5 class="experience-text-date">Aug 2017 -- May 2021</h5>
-            <p class="subTitle experience-text-desc">CGPA: 9.32/10</p>
-            <div class="skills">
-              <div class="skills__skill">Neural Network & Fuzzy Logic</div>
-              <div class="skills__skill">Object Oriented Programming</div>
-              <div class="skills__skill">Database Management Systems</div>
-              <div class="skills__skill">Digital Image Processing</div>
-              <div class="skills__skill">Digital Signal Processing</div>
-              <div class="skills__skill">Embedded Systems</div>
-              <div class="skills__skill">Microcontrollers & Applications</div>
-              <div class="skills__skill">Microprocessors & Applications</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="experiences" class="projects sec-pad">
-      <h2 class="heading heading-sec heading-sec__mb-bg">
-        <span class="heading-sec__main">Experiences</span>
-      </h2>
-      <div class="experience-cards-div">
-        <!-- <div class="experience-card">
-          <div class="experience-banner" style="background: rgb(150, 149, 193);">
-            <div class="experience-blurred_div">
-
-            </div>
-            <div class="experience-div-company">
-              <h5 class="experience-text-company">NeuroML Lab</h5>
-            </div>
-            <img crossorigin="anonymous" class="experience-roundedimg" src="./images/neurml_lab.png" alt="NeuroML Lab">
-          </div>
-          <div class="experience-text-details">
-            <h5 class="experience-text-role">Computer Vision Student Researcher</h5>
-            <h5 class="experience-text-date">April 2024 – Present</h5>
-            <p class="subTitle experience-text-desc"></p>
-            <ul style="margin: 1.5rem;">
-              <li style="list-style-type: disc;" class="subTitle">Building neuro-inspired self-supervised model to simulate the visual cortex’s information processing.</li>
-              <li style="list-style-type: disc;" class="subTitle">Conducted in-depth study of biologically plausible data augmentation techniques; determined the relationship between
-activations of multimodal models and vision transformers with neural responses.</li>
-            </ul>
-          </div>
-        </div> -->
-
-
-        <div class="experience-card">
-          <div class="experience-banner" style="background: rgb(4, 41, 124);">
-            <div class="experience-blurred_div">
-
-            </div>
-            <div class="experience-div-company">
-              <h5 class="experience-text-company">Quantiphi</h5>
-            </div>
-            <img crossorigin="anonymous" class="experience-roundedimg" src="./images/quantiphi_logo.png" alt="Quantiphi">
-          </div>
-          <div class="experience-text-details">
-            <h5 class="experience-text-role">Machine Learning Engineer</h5>
-            <h5 class="experience-text-date">July 2021 – May 2023</h5>
-            <p class="subTitle experience-text-desc"></p>
-            <ul style="margin: 1.5rem;">
-              <li style="list-style-type: disc;" class="subTitle">Developed DocumentAI-powered ML pipeline for processing documents, processing 500+ documents daily.</li>
-              <li style="list-style-type: disc;" class="subTitle">Developed a continuous training and deployment pipeline for predicting credit scores using a deep neural network.</li>
-              <li style="list-style-type: disc;" class="subTitle">Deployed the pipeline on GCP MLOps platform (Vertex AI) for large-scale deployment and real-time model updates, ensuring optimal performance.</li>
-              <li style="list-style-type: disc;" class="subTitle">Developed and fine-tuned an EfficientDet-based object detection model using TensorFlow, achieving a real-time inference latency of 70ms.</li>
-            </ul>
-          </div>
-        </div>
-        
-        <div class="experience-card">
-          <div class="experience-banner" style="background: rgb(11, 21, 45);">
-            <div class="experience-blurred_div"></div>
-            <div class="experience-div-company">
-              <h5 class="experience-text-company">Godrej Interio</h5>
-            </div>
-            <img crossorigin="anonymous" class="experience-roundedimg" src="./images/godrej_interio_logo.jpeg" alt="Godrej Interio">
-          </div>
-          <div class="experience-text-details">
-            <h5 class="experience-text-role">Intern</h5>
-            <h5 class="experience-text-date">December 2019 – December 2019</h5>
-            <p class="subTitle experience-text-desc"></p>
-            <ul style="margin: 1.5rem;">
-              <li style="list-style-type: disc;" class="subTitle">
-                Created an air compressor monitoring system with Deluxe Microprocessor Controller I, Arduino, and Raspberry Pi.  
+            <ul class="socials" aria-label="Profiles">
+              <li>
+                <a href="mailto:pragnyapathak99@gmail.com" class="socials__link" aria-label="Email">
+                  <svg class="icon"><use href="#icon-mail" /></svg>
+                </a>
               </li>
-              <li style="list-style-type: disc;" class="subTitle">
-                Enabled users to access and store compressor data via a single integrated dashboard for monitoring and analysis.  
+              <li>
+                <a href="https://www.linkedin.com/in/pragnya-pathak/" class="socials__link" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <svg class="icon"><use href="#icon-linkedin" /></svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/pathak-pragnya" class="socials__link" target="_blank" rel="noopener" aria-label="GitHub">
+                  <svg class="icon"><use href="#icon-github" /></svg>
+                </a>
               </li>
             </ul>
           </div>
+          <div class="hero__photo-wrap">
+            <img src="./images/pragnya_photo.jpg" alt="Portrait of Pragnya Pathak" class="hero__photo" />
+          </div>
         </div>
 
-      </div>
-    </section>
+        <div class="main-container">
+          <ul class="highlights" aria-label="Key achievements">
+            <li class="highlight">
+              <span class="highlight__metric">5&times;</span>
+              <span class="highlight__label">inference TPS for Llama-3.2-3B on-device via self-speculative decoding</span>
+            </li>
+            <li class="highlight">
+              <span class="highlight__metric">~51%</span>
+              <span class="highlight__label">quantized accuracy gain on Qwen3-0.6B with Adascale + 8-bit mixed precision</span>
+            </li>
+            <li class="highlight">
+              <span class="highlight__metric">50+</span>
+              <span class="highlight__label">production image-enhancement models benchmarked on Snapdragon NPU &amp; GPU</span>
+            </li>
+            <li class="highlight">
+              <span class="highlight__metric">$500K+</span>
+              <span class="highlight__label">revenue from four contracts won with an ML document pipeline</span>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-<section id="projects" class="projects sec-pad">
-  <h2 class="heading heading-sec heading-sec__mb-bg">
-    <span class="heading-sec__main">Projects</span>
-  </h2>
-  <div class="project-cards-container" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
-    
-    <!-- Project 1 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/projects/mental-health-llm.webp') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.8); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              Mental Health Counselling
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Fine-tuned Falcon LLM using LoRA and 4-bit quantization for empathy-driven mental health counseling, achieving a 28% improvement in ROUGE and BLEU scores.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Python</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Large Language Models</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">HuggingFace Transformers</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">LoRA</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Quantization</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Prompt Engineering</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">ROUGE</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">BLEU</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">PyTorch</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <!-- Project 2 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/projects/rag.png') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              Retrieval-Augmented Generation (RAG) System
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Built a RAG system with LangChain and HuggingFace for efficient document retrieval on the QMSum dataset, achieving enhanced retrieval accuracy with ColBERT-based re-ranking.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Python</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">LangChain</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">HuggingFace Transformers</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">ColBERT</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Document Retrieval</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Re-ranking</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <!-- Project 3 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/projects/makeup.png') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              Makeup Product Categorization
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Developed a categorization model for makeup products using advanced feature extraction (NER, n-grams, TF-IDF) and a combination of GPT-3 and SVM, achieving 91% accuracy in e-commerce product classification.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Python</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">NER</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">n-grams</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">TF-IDF</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">GPT-3</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">SVM</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">E-commerce</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <!-- Project 4 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/projects/gemm.png') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              GPGPU based General Matrix Multiplication (GEMM) Acceleration - CUDA
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Implemented a GPGPU-accelerated GEMM operation using CUDA, optimizing parallel computation to significantly reduce matrix multiplication time while maintaining 91% accuracy.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">CUDA</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">GPGPU</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">C++</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Matrix Multiplication</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Parallel Computing</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Optimization</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <!-- Project 5 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/projects/ip.png') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              GPU-Accelerated Filters for Real-Time Image and Signal Processing
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Developed GPU-accelerated filters for real-time image and signal processing applications, leveraging CUDA to enhance processing speed and efficiency.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">GPU Programming</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">CUDA</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Image Processing</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Signal Processing</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Real-Time Systems</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">C++</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <!-- Project 6 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/projects/recipe.webp') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              Personalized Recipe Recommendations with Factorization Machine
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Implemented a personalized recipe recommendation system using Factorization Machines, enhancing user experience by tailoring suggestions based on individual preferences and dietary restrictions.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Python</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Factorization Machines</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Recommendation Systems</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Machine Learning</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Personalization</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <!-- Project 7 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/projects/plant.webp') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              Plant Species Classification Model Optimization
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Optimized a machine learning model for classifying plant species, utilizing advanced techniques to improve accuracy and reduce computational overhead.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Python</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Machine Learning</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Deep Learning</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Computer Vision</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Model Optimization</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">PyTorch</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <!-- Project 8 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/projects/geneformer.png') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              Transformer-Based Gene and Cell Classification Using GeneFormer
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Developed GeneFormer, a transformer-based model for accurate classification of genes and cells, enhancing bioinformatics research through improved data analysis techniques.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Python</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Transformers</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Gene Classification</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Cell Classification</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Bioinformatics</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">GeneFormer</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <!-- Project 9 -->
-    <div class="project-card-container" style="perspective: 1000px; width: 100%;">
-      <div class="project-card" style="height: 300px; transform-style: preserve-3d; transition: transform 0.6s; position: relative;">
-        <!-- Front Side -->
-        <div class="project-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-size: 14px;">
-          <div class="project-banner" style="position: relative; flex: 1; background: url('./images/amine.png') no-repeat center center/cover;">
-            <h3 style="position: absolute; bottom: 10px; left: 10px; color: white; background: rgba(0, 0, 0, 0.5); padding: 5px 10px; border-radius: 4px; font-size: 16px;">
-              Exploration and Optimization of Deep Convolutional Generative Adversarial Network
-            </h3>
-          </div>
-          <div class="project-details" style="padding: 10px; flex: 1; background: #f9f9f9;">
-            <p>Explored and optimized deep convolutional GAN architectures to enhance image generation quality, focusing on reducing training time and improving model stability.</p>
-          </div>
-        </div>
-        <!-- Back Side -->
-        <div class="project-card-back" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; border: 1px solid #ddd; border-radius: 8px; background: #f9f9f9; transform: rotateY(180deg); padding: 10px; font-size: 14px;">
-          <h4 style="font-size: 16px; margin-bottom: 10px;">Skills:</h4>
-          <div style="display: flex; flex-wrap: wrap; gap: 5px;">
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Python</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Deep Learning</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Generative Adversarial Networks</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Convolutional Networks</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">Optimization</span>
-            <span style="background: #e0e0e0; padding: 5px 10px; border-radius: 5px; font-size: 12px;">PyTorch</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-  </div>
-</section>
-
-<script>
-  // Add hover flip functionality to all project cards
-  const projectCards = document.querySelectorAll('.project-card-container');
-  
-  projectCards.forEach(card => {
-    card.addEventListener('mouseenter', () => {
-      card.querySelector('.project-card').style.transform = 'rotateY(180deg)';
-    });
-    
-    card.addEventListener('mouseleave', () => {
-      card.querySelector('.project-card').style.transform = 'rotateY(0deg)';
-    });
-  });
-</script>
-
-    <section id="certifications" class="projects sec-pad">
-      <h2 class="heading heading-sec heading-sec__mb-bg">
-        <span class="heading-sec__main">Certifications</span>
-      </h2>
-
-      <div class="achievement-cards-div">
-        <div class="certificate-card">
-          <a class="blog-card" target="_blank" href="https://www.credential.net/600aa139-c09c-4f76-9ce6-94d52651a0ae#acc.u8zHOtem">
-              <div class="go-corner">
-                <div class="go-arrow">→</div>
-              </div>
-            <div class="certificate-detail-div">
-              <h5 class="card-title">
-               Associate Cloud Engineer (Google)
-              </h5>
-              <p class="card-subtitle">
-                <strong> Skills: </strong> Google Cloud Platform, Cloud Computing, Virtual Machines, Kubernetes, Cloud Storage, IAM, Networking, Security, Monitoring, Logging, Deployment Manager, Cloud Functions, Cloud SQL, BigQuery, Dataflow, Pub/Sub, Cloud Composer, Cloud Scheduler, Cloud Tasks, Cloud Run, Cloud Endpoints, Cloud CDN, Cloud Armor, Cloud Storage Transfer Service, IAM Configuration, Logging & Monitoring
-              </p>
-            </div>
-          </a>
-        </div>
-
-        <div class="certificate-card">
-          <a class="blog-card" target="_blank" href="https://learn.nvidia.com/certificates?id=cb66228eed674b749e4dfdb7f79d3bce">
-              <div class="go-corner">
-                <div class="go-arrow">→</div>
-              </div>
-            <div class="certificate-detail-div">
-              <h5 class="card-title">
-                Accelerating End-to-End Data Science Workflows (NVIDIA)
-              </h5>
-              <p class="card-subtitle">
-                Gained proficiency in GPU-accelerated data preparation, feature extraction (cuDF, Apache Arrow), machine learning (XGBoost, cuML), and large-scale graph analytics (cuGraph). 
-                 <br>
-                <strong> Skills:</strong> GPU-Accelerated Data Science, cuDF, Apache Arrow, XGBoost, cuML, cuGraph, cuXFilter, Data Preparation, Feature Extraction, Machine Learning, Graph Analytics, Data Visualization
-              </p>
-            </div>
-          </a>
-        </div>
-    </section>
-
-    <footer id="contact" class="main-footer">
-      <div class="main-container">
-        <div class="main-footer__upper">
-          <div class="main-footer__row main-footer__row-1">
-            <h2 class="heading heading-sm main-footer__heading-sm">
-              <span>Social</span>
-            </h2>
-            <div class="main-footer__social-cont">
-              <a target="_blank" rel="noreferrer" href="mailto:prpathak@ucsd.edu">
-                <img
-                  class="main-footer__icon"
-                  src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAe1BMVEUAAAD////W1tZFRUVOTk6Hh4fR0dE5OTksLCzMzMzDw8P6+vrz8/McHBz39/dqamp4eHgKCgpcXFzg4OAiIiLGxsavr69KSkpWVla4uLjr6+sSEhJAQECmpqaQkJDe3t6cnJyAgIBlZWUzMzMoKCh6enoZGRmMjIyhoaHAoqnnAAAGPklEQVR4nO2d2ZaiMBBAExQRcUeQxQVx/f8vHHR6QYVAKokBuu6Zt2nSdTtAUkkBhCAIgiAIgiAIgiAIgiAIgiAIgiAIgpSyiON4NZmshr8crXc2PRibgrYqOA55iYvEjlc/HD3wPM/O/uUYFGHAKGyLjc2NZ775XXx3TDvEeNB/Fkw7pfdgus0LbnWHowR79XuG6o5FEQPrv2CcOLpDUcVo+DCcd+8a/GG3yAStge4wFOKuM8Oz7iiUcluQi607CKU4Q3LUHYNiDqSnOwTFmKSvOwTFmCTQHYJiTLLUHYJiTJLqDkExJpnpDkExaNh+0LD9mGSuOwTFmB1PLf5GH6Jh20HD9mOSg9Dx48h197ntiJ99gxE/vzsl3/si+/3ejcZia50mMYWO92bLZdC/87yxxL9blNvg+trV6veDIFimc0+r4Tgcimzk1SDeRloNKY1mSgV7rmB84oaUKuzGSyIcnQxDGp1X1cECiFNDPDgphtQJAwWCm5uMDRU5hpTudxPZgnM5i/GyDKkzktuNR1/sFvqDNENK3V1hAQSMubQNMYmG1LFldePQl7elKdMwG/93FxmCM9ExMI9cQ0qNpbDfRm5VgWxD6uwsIb/VXGYH0kpDD3DB2zOBO07g82cSU5t1TIXhcgOY90bbDbQDzT33b6P7qyVg2CMTwMDrGHOQYH/Efwud+tkNfMr4gQrD+zVlJawGihmHC37BK2CMd+f3KbGA4f+soQc4d6KU0+8ESXT90+NYYUNCdoAROOS5GldX/hOFut9Dk4Dh6TuCwOOPwD2cSnxeWSxH3K1nN7Sf5gUMfxOG047/VHXCeuP/MeG/Aqdebm1BiiEhSx/QjXWSqhRwBbpJfmLBuoY4DMnqwD/dcEZV3bgCdCB9aVWWYTZgAWYcUcKcjafMCUlJk9eXlSEBw9f51+UMmDXaLxXXOeIEcJMevbUHN3QKTirA1UiTkpWqFPD3cg/v7Ug1zLI3wAKYsSw4Va0bf0PjsCh1kWyYZeCAm/tt/dLKZAbIW/YFHVhpeGD8b7HhfRmM//ZgHJ5O1fWW/wqM/Nc/Uy1D1j5+mSHZ3Pi7cZxbVF0cAKf64Fw2uLINWfuHpYbkkgJWM6Pk62gLkCaNb+XzXBWG92kcd5DUGTy68QAYIoyAsXKgxjBLqgC3Cse3AsBh04QZiSpDstgBJlyA4bRyIVaZYTYbB1xQ3LhJVRam0JCcroD8n4tpWL1aoNIwy41DpU9NuddjdQxqDckJkFTVpWYOrdgwm58AkqpaRDXXQZQbZtM4Fd3o1F7L+oAhmUjcD/tiX39Z+ROG96RK6qnKVaijYOZdhCVY2vP0iwfFaRLIUFYfEhJDkqpCom1JmgQyZFWy8xlmSRVk3eydwZyzPudzhiReipeIOAn3HusHDTPHneCZ6pavzDXDMEuqRK7G8Q7yKz9sSC476Pg/9WD1Kp82zJKqEJAF3nc56m5WaTckqytgi6PmTlUzDAHd6F6BHajLMEuqeHJjsfpNPYZcxU3RQah4U5chIWm9bpz6gjXG+gwJqZNUucK18AKGgKqYF2aDivE/8sUL4eGGVEIxpcXc4nBsWPnUMwKGMoq341l5KUmUQEvgnmAbMt84IKc8/WiWhGCnUipuKwyZb42QVYDfKyoocaCTtDcaYEjI+e1qtHvSGm+EIbGeBw73Kq/phhjenzD4jsRxfXkdSJpjSIZm6Bl71/Bukh8iYte1fdAwY7gOln3pz7o1yVANaIiGzQcN0bD5oCEDNc9oS4dtyHxvouoXJkgCDdGw+XTfkP2EZQcMF2iIho0HDdGw+aAhGjafCkPme/XRsBmIGIq9a+ZTdN8w7rzhhKWAhrqDrwUaomHziQUMZ+t+81kzl+0rDF3gdyo/C7PGs8KwA6Bh+zHJRncIijGJpTsExaBh+0HD9oOG7QcN2w8ath80bD9/wbDrX60+ksVWdwxK2S4I2ah+H5lOosdbNiCvMWwLyeM538lW6RvXdDL6etnbCvBG9FZg/DyDu+imopHfpE+6d6JO/efdjbnhjkGvXGko04Jv+qzPiR/ePyXpPT4iqXszoj6DAmzW57Xiyen+Oclea/j+bmaeljwogiAIgiAIgiAIgiAIgiAIgiAIgiDIZ/kHg9KyUp6T3ygAAAAASUVORK5CYII="
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/PragnyaPathak/">
-                <img
-                  class="main-footer__icon"
-                  src="https://www.citypng.com/public/uploads/preview/hd-white-square-outline-linkedin-in-icon-symbol-png-31623972553hxk4l9ziuw.png"
-                  alt="icon"
-                />
-              </a>
-              <a target="_blank" rel="noreferrer" href="https://github.com/pathak-pragnya">
-                <img
-                  class="main-footer__icon"
-                  src="https://d33wubrfki0l68.cloudfront.net/5557d5a11584d7201a38ee1a95200f57a4cc0f88/15085/assets/png/github-ico.png"
-                  alt="icon"
-                />
-              </a>
-            </div>
-          </div>
-          <div class="main-footer__row main-footer__row-2">
-            <h4 class="heading heading-sm text-lt">Pragnya Pathak</h4>
-            <p class="main-footer__short-desc">
-              An ML Engineer
+      <section id="about" class="section section--alt">
+        <div class="main-container about">
+          <div>
+            <h2 class="section__title">About</h2>
+            <p class="about__para">
+              I'm an <strong>AI Engineer at Qualcomm</strong>, where I work on bringing generative AI to the edge:
+              quantizing models with <strong>AIMET</strong>, converting and deploying them with the
+              <strong>QAIRT SDK</strong>, and squeezing out latency with techniques like speculative decoding and
+              mixed-precision quantization.
+            </p>
+            <p class="about__para">
+              Before that I spent two years as a <strong>Machine Learning Engineer at Quantiphi</strong> building
+              production document-AI, computer vision and MLOps pipelines on Google Cloud. I hold an
+              <strong>MS in Machine Learning &amp; Data Science from UC San Diego</strong>, where I researched
+              brain-AI alignment in the NeuroML Lab and served as a teaching assistant.
             </p>
           </div>
+          <div>
+            <h3 class="about__subtitle">Core strengths</h3>
+            <ul class="chips chips--lg">
+              <li class="chip chip--accent">On-device AI</li>
+              <li class="chip chip--accent">LLM / VLM inference optimization</li>
+              <li class="chip chip--accent">Model quantization</li>
+              <li class="chip chip--accent">Speculative decoding</li>
+              <li class="chip">Computer vision</li>
+              <li class="chip">NLP &amp; LLM fine-tuning</li>
+              <li class="chip">CUDA &amp; GPU programming</li>
+              <li class="chip">MLOps on GCP</li>
+            </ul>
+          </div>
         </div>
-        <div class="main-footer__lower">
-          &copy; Copyright 2023. Made by Pragnya Pathak
+      </section>
+
+      <section id="experience" class="section">
+        <div class="main-container">
+          <h2 class="section__title">Experience</h2>
+
+          <div class="timeline">
+            <article class="job">
+              <header class="job__header">
+                <div>
+                  <h3 class="job__role">Engineer, AI</h3>
+                  <p class="job__company">Qualcomm &middot; San Diego, CA</p>
+                </div>
+                <p class="job__date">Jul 2025 &ndash; Present</p>
+              </header>
+              <ul class="job__bullets">
+                <li>
+                  Enabled <strong>Llama-3.2-3B</strong> for on-device inference with self-speculative decoding,
+                  achieving a <strong>5&times; increase in inference TPS</strong>, and added long-context support
+                  with token eviction.
+                </li>
+                <li>
+                  Improved quantized accuracy of the <strong>Qwen3-0.6B</strong> LLM by
+                  <strong>about 51%</strong> by combining Adascale with 8-bit mixed-precision quantization.
+                </li>
+                <li>
+                  Optimized <strong>Stable Diffusion 1.5 Inpainting</strong> for on-device inference on the
+                  Snapdragon NPU, using AIMET to quantize the text encoder, U-Net and VAE, and QAIRT tools for
+                  conversion and deployment.
+                </li>
+                <li>
+                  Supported end-to-end on-device deployment of <strong>LLMs, VLMs and ASR models</strong> with
+                  AIMET and the QAIRT SDK.
+                </li>
+                <li>
+                  Developed an <strong>OpenAI API-compatible inference server</strong> for serving non-generative
+                  AI models with hardware-accelerated inference on the NPU.
+                </li>
+                <li>
+                  Built an automated testing and benchmarking pipeline for <strong>50+ production
+                  image-enhancement models</strong> in a photo-editing application, validating accuracy and latency
+                  across Snapdragon NPU and GPU with ONNX Runtime and Windows ML.
+                </li>
+              </ul>
+              <ul class="chips">
+                <li class="chip">AIMET</li>
+                <li class="chip">QAIRT SDK</li>
+                <li class="chip">ONNX Runtime</li>
+                <li class="chip">Windows ML</li>
+                <li class="chip">Snapdragon NPU</li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <header class="job__header">
+                <div>
+                  <h3 class="job__role">Machine Learning Engineer</h3>
+                  <p class="job__company">Quantiphi</p>
+                </div>
+                <p class="job__date">Nov 2021 &ndash; May 2023</p>
+              </header>
+              <ul class="job__bullets">
+                <li>
+                  Built a GCP-based AI pipeline processing <strong>100+ medical documents/hour</strong> with
+                  <strong>97% classification</strong> and <strong>94% extraction accuracy</strong>.
+                </li>
+                <li>
+                  Designed an ML-driven document pipeline on Document AI that helped secure
+                  <strong>four additional contracts ($500K+ revenue)</strong>.
+                </li>
+                <li>
+                  Developed an OCR-based PII redaction pipeline using OpenCV, ORB, SIFT and homography-based image
+                  registration, <strong>reducing manual effort by 80%</strong>.
+                </li>
+                <li>
+                  Trained deep learning models with multi-GPU distributed training (TF MirroredStrategy).
+                </li>
+                <li>
+                  Built an MLOps pipeline on GCP Vertex AI to predict credit risk over millions of rows of data.
+                </li>
+              </ul>
+              <ul class="chips">
+                <li class="chip">Document AI</li>
+                <li class="chip">Vertex AI</li>
+                <li class="chip">TensorFlow</li>
+                <li class="chip">OpenCV</li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <header class="job__header">
+                <div>
+                  <h3 class="job__role">Machine Learning Engineer Intern</h3>
+                  <p class="job__company">Quantiphi</p>
+                </div>
+                <p class="job__date">Jul 2021 &ndash; Nov 2021</p>
+              </header>
+              <ul class="job__bullets">
+                <li>Developed a car damage detection pipeline with the TensorFlow Object Detection API.</li>
+                <li>
+                  Fine-tuned EfficientDet-D0 with data augmentation for real-time inference at
+                  <strong>72 ms/image</strong>.
+                </li>
+              </ul>
+            </article>
+          </div>
         </div>
+      </section>
+
+      <section id="projects" class="section section--alt">
+        <div class="main-container">
+          <h2 class="section__title">Research &amp; Projects</h2>
+
+          <div class="projects">
+            <article class="project">
+              <p class="project__context">Snapdragon Multiverse Hackathon</p>
+              <h3 class="project__title">DecoAI: Agentic Event Decoration Assistant</h3>
+              <p class="project__metric">On-device multimodal AI on Hexagon NPU</p>
+              <p class="project__desc">
+                Agentic assistant that generates decor concepts, tracks inventory, estimates cost and recommends
+                purchases. Runs Stable Diffusion 2.1 and Qwen2.5-VL-7B on-device on Snapdragon X Elite.
+              </p>
+              <ul class="chips">
+                <li class="chip">Agentic AI</li>
+                <li class="chip">Stable Diffusion</li>
+                <li class="chip">Qwen2.5-VL</li>
+              </ul>
+            </article>
+
+            <article class="project">
+              <p class="project__context">GPU Programming</p>
+              <h3 class="project__title">CUDA GEMM Acceleration</h3>
+              <p class="project__metric">3.5 TFLOPs &middot; 89% of peak GPU performance</p>
+              <p class="project__desc">
+                Optimized a GEMM kernel with 2D tiling, shared memory and thread coarsening; tuned parameters using
+                Nsight Compute profiling and roofline analysis.
+              </p>
+              <ul class="chips">
+                <li class="chip">CUDA</li>
+                <li class="chip">C++</li>
+                <li class="chip">Nsight Compute</li>
+              </ul>
+              <a class="project__link" href="https://github.com/pathak-pragnya/high-performance-matrix-multiplication-using-cuda" target="_blank" rel="noopener">
+                View code <svg class="icon icon--sm"><use href="#icon-arrow" /></svg>
+              </a>
+            </article>
+
+            <article class="project">
+              <p class="project__context">NeuroML Lab, UC San Diego</p>
+              <h3 class="project__title">Brain-AI Alignment via Self-Supervised Vision</h3>
+              <p class="project__metric">ViT representations vs. primate visual cortex</p>
+              <p class="project__desc">
+                Studied how self-supervised vision models trained on egocentric data mirror biological visual
+                processing. Compared VC-1 ViT-B/ViT-L (Ego4D, ImageNet) against neural recordings with a ridge
+                regression + Pearson correlation predictivity pipeline.
+              </p>
+              <ul class="chips">
+                <li class="chip">Vision Transformers</li>
+                <li class="chip">Self-supervised learning</li>
+                <li class="chip">Neuroscience</li>
+              </ul>
+            </article>
+
+            <article class="project">
+              <p class="project__context">LLM Fine-Tuning</p>
+              <h3 class="project__title">Efficient Falcon Fine-Tuning with LoRA &amp; 4-bit Quantization</h3>
+              <p class="project__metric">+25% BLEU and ROUGE</p>
+              <p class="project__desc">
+                Fine-tuned Falcon on 100K+ mental health conversations for more fluent, empathetic responses, with
+                training and inference pipelines in PyTorch and Hugging Face.
+              </p>
+              <ul class="chips">
+                <li class="chip">LoRA</li>
+                <li class="chip">Quantization</li>
+                <li class="chip">Hugging Face</li>
+              </ul>
+              <a class="project__link" href="https://github.com/pathak-pragnya/mental-health-LLM" target="_blank" rel="noopener">
+                View code <svg class="icon icon--sm"><use href="#icon-arrow" /></svg>
+              </a>
+            </article>
+
+            <article class="project">
+              <p class="project__context">Autonomous Driving</p>
+              <h3 class="project__title">Multi-path Trajformers: Trajectory Forecasting</h3>
+              <p class="project__metric">minFDE of 0.775</p>
+              <p class="project__desc">
+                Forecasted vehicle trajectories in urban driving scenes using Monte Carlo estimation and dual-path
+                decoding; explored teacher-student learning (Waymo TNT) and Bayesian attention.
+              </p>
+              <ul class="chips">
+                <li class="chip">Transformers</li>
+                <li class="chip">Motion forecasting</li>
+                <li class="chip">PyTorch</li>
+              </ul>
+              <a class="project__link" href="https://github.com/pathak-pragnya/motion-forecasting-argoverse" target="_blank" rel="noopener">
+                View code <svg class="icon icon--sm"><use href="#icon-arrow" /></svg>
+              </a>
+            </article>
+
+            <article class="project">
+              <p class="project__context">NLP</p>
+              <h3 class="project__title">Transformer Encoder-Decoder with ALiBi</h3>
+              <p class="project__metric">Perplexity 589.8 &rarr; 84.7 &middot; 83.1% accuracy</p>
+              <p class="project__desc">
+                Built a Transformer encoder-decoder for sentence classification and language modeling, using ALiBi
+                positional biases to improve attention.
+              </p>
+              <ul class="chips">
+                <li class="chip">Transformers</li>
+                <li class="chip">ALiBi</li>
+                <li class="chip">PyTorch</li>
+              </ul>
+            </article>
+
+            <article class="project">
+              <p class="project__context">Information Retrieval</p>
+              <h3 class="project__title">Document Retrieval with RAG</h3>
+              <p class="project__metric">Dense retrieval with optimized FAISS indexing</p>
+              <p class="project__desc">
+                Retrieval-augmented generation system using LangChain and FAISS, with transformer-based encoders and
+                tuned vector indexing for faster, more accurate search.
+              </p>
+              <ul class="chips">
+                <li class="chip">LangChain</li>
+                <li class="chip">FAISS</li>
+                <li class="chip">Embeddings</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="main-container">
+          <h2 class="section__title">Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3 class="skill-group__title">AI Inference</h3>
+              <ul class="chips">
+                <li class="chip chip--accent">QAIRT SDK</li>
+                <li class="chip chip--accent">AIMET</li>
+                <li class="chip">ONNX Runtime</li>
+                <li class="chip">Windows ML</li>
+                <li class="chip">Olive</li>
+                <li class="chip">Genie</li>
+                <li class="chip">llama.cpp</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group__title">ML Frameworks</h3>
+              <ul class="chips">
+                <li class="chip chip--accent">PyTorch</li>
+                <li class="chip">TensorFlow</li>
+                <li class="chip">Hugging Face</li>
+                <li class="chip">Keras</li>
+                <li class="chip">OpenCV</li>
+                <li class="chip">ONNX</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group__title">Languages</h3>
+              <ul class="chips">
+                <li class="chip chip--accent">Python</li>
+                <li class="chip chip--accent">C++</li>
+                <li class="chip">CUDA</li>
+                <li class="chip">SQL</li>
+                <li class="chip">MATLAB</li>
+                <li class="chip">Bash</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-group__title">Cloud &amp; Tools</h3>
+              <ul class="chips">
+                <li class="chip">Google Cloud (GCP)</li>
+                <li class="chip">Vertex AI</li>
+                <li class="chip">BigQuery</li>
+                <li class="chip">Kubernetes</li>
+                <li class="chip">Docker</li>
+                <li class="chip">Git</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section section--alt">
+        <div class="main-container">
+          <h2 class="section__title">Education</h2>
+          <div class="edu-grid">
+            <article class="edu">
+              <img src="./images/ucsd_logo.png" alt="UC San Diego logo" class="edu__logo" />
+              <div>
+                <h3 class="edu__school">University of California, San Diego</h3>
+                <p class="edu__degree">M.S. Machine Learning &amp; Data Science (Electrical &amp; Computer Engineering)</p>
+                <p class="edu__meta">Sep 2023 &ndash; Jun 2025 &middot; GPA 3.65/4</p>
+                <p class="edu__detail">
+                  Teaching Assistant for Supervised &amp; Unsupervised Machine Learning and Python Programming.
+                </p>
+                <ul class="chips">
+                  <li class="chip">Deep Learning</li>
+                  <li class="chip">NLP</li>
+                  <li class="chip">Computer Vision</li>
+                  <li class="chip">GPU Programming</li>
+                </ul>
+              </div>
+            </article>
+            <article class="edu">
+              <img src="./images/DJSCE_Logo.png" alt="Dwarkadas J. Sanghvi College of Engineering logo" class="edu__logo" />
+              <div>
+                <h3 class="edu__school">Dwarkadas J. Sanghvi College of Engineering</h3>
+                <p class="edu__degree">B.E. Electronics Engineering (University of Mumbai)</p>
+                <p class="edu__meta">Aug 2017 &ndash; May 2021 &middot; CGPA 9.32/10</p>
+                <ul class="chips">
+                  <li class="chip">Image Processing</li>
+                  <li class="chip">Signal Processing</li>
+                  <li class="chip">Database Management</li>
+                  <li class="chip">VLSI Design</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="subsection__title">Certifications</h3>
+          <div class="cert-grid">
+            <a class="cert" href="https://www.credential.net/600aa139-c09c-4f76-9ce6-94d52651a0ae#acc.u8zHOtem" target="_blank" rel="noopener">
+              <span class="cert__name">Associate Cloud Engineer</span>
+              <span class="cert__issuer">Google Cloud</span>
+              <svg class="icon icon--sm cert__arrow"><use href="#icon-arrow" /></svg>
+            </a>
+            <a class="cert" href="https://learn.nvidia.com/certificates?id=cb66228eed674b749e4dfdb7f79d3bce" target="_blank" rel="noopener">
+              <span class="cert__name">Accelerating End-to-End Data Science Workflows</span>
+              <span class="cert__issuer">NVIDIA Deep Learning Institute</span>
+              <svg class="icon icon--sm cert__arrow"><use href="#icon-arrow" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="main-container">
+        <div class="footer__upper">
+          <div>
+            <h2 class="footer__title">Let's connect</h2>
+            <p class="footer__desc">
+              Open to conversations about on-device AI, model optimization and ML engineering roles.
+            </p>
+            <a href="mailto:pragnyapathak99@gmail.com" class="btn btn--theme">pragnyapathak99@gmail.com</a>
+          </div>
+          <ul class="footer__links">
+            <li>
+              <a href="mailto:pragnyapathak99@gmail.com" class="footer__link">
+                <svg class="icon"><use href="#icon-mail" /></svg> Email
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/pragnya-pathak/" class="footer__link" target="_blank" rel="noopener">
+                <svg class="icon"><use href="#icon-linkedin" /></svg> linkedin.com/in/pragnya-pathak
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/pathak-pragnya" class="footer__link" target="_blank" rel="noopener">
+                <svg class="icon"><use href="#icon-github" /></svg> github.com/pathak-pragnya
+              </a>
+            </li>
+            <li class="footer__link footer__link--static">
+              <svg class="icon"><use href="#icon-pin" /></svg> San Diego, CA
+            </li>
+          </ul>
+        </div>
+        <p class="footer__lower">&copy; <span id="year">2026</span> Pragnya Pathak</p>
       </div>
     </footer>
+
+    <script>
+      (function () {
+        var btn = document.querySelector('.header__menu-btn');
+        var header = document.querySelector('.header');
+        var links = document.querySelectorAll('.header__link');
+
+        function setOpen(open) {
+          header.classList.toggle('header--open', open);
+          btn.setAttribute('aria-expanded', String(open));
+        }
+
+        btn.addEventListener('click', function () {
+          setOpen(!header.classList.contains('header--open'));
+        });
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            setOpen(false);
+          });
+        });
+
+        if ('IntersectionObserver' in window) {
+          var byId = {};
+          links.forEach(function (link) {
+            byId[link.getAttribute('href').slice(1)] = link;
+          });
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                var link = byId[entry.target.id];
+                if (link && entry.isIntersecting) {
+                  links.forEach(function (l) {
+                    l.classList.remove('is-active');
+                  });
+                  link.classList.add('is-active');
+                }
+              });
+            },
+            { rootMargin: '-45% 0px -50% 0px' }
+          );
+          Object.keys(byId).forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el) observer.observe(el);
+          });
+        }
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+      })();
+    </script>
   </body>
 </html>
